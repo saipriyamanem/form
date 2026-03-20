@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Form</title>
+    <link rel="stylesheet" href="two.css" />
+  </head>
+  <body>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" />
+
+      <label for="age">Age</label>
+      <input type="number" id="age" placeholder="Enter your age" />
+
+      <label for="role">Which option best describes you?</label>
+      <select id="role">
+        <option value="">Please choose one option</option>
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+        <option value="lecturer">Lecturer</option>
+        <option value="professor">Professor</option>
+        <option value="model">Model</option>
+        <option value="actor">Actor</option>
+      </select>
+
+      <p>Would you recommend GeeksforGeeks to a friend?</p>
+      <label><input type="radio" name="recommend" value="yes" /> Yes</label>
+      <label><input type="radio" name="recommend" value="no" /> No</label>
+      <label><input type="radio" name="recommend" value="maybe" /> Maybe</label>
+
+      <p>Languages and Frameworks known (check all that apply)</p>
+      <label><input type="checkbox" name="lang" value="C" /> C</label>
+      <label><input type="checkbox" name="lang" value="C++" /> C++</label>
+      <label><input type="checkbox" name="lang" value="C#" /> C#</label>
+      <label><input type="checkbox" name="lang" value="Java" /> Java</label>
+      <label><input type="checkbox" name="lang" value="Python" /> Python</label>
+      <label><input type="checkbox" name="lang" value="JS" /> Javascript</label>
+      <label><input type="checkbox" name="lang" value="React" /> React</label>
+      <label
+        ><input type="checkbox" name="lang" value="Angular" /> Angular</label
+      >
+      <label><input type="checkbox" name="lang" value="Django" /> Django</label>
+      <label><input type="checkbox" name="lang" value="Spring" /> Spring</label>
+
+      <label for="comments">Any comments or suggestions</label>
+      <input type="text" id="comments" placeholder="Enter your comment here" />
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
